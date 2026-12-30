@@ -1,0 +1,15 @@
+{
+  local d = (import 'doc-util/main.libsonnet'),
+  '#':: d.pkg(name='v1', url='', help=''),
+  backup: (import 'backup.libsonnet'),
+  backupRepository: (import 'backupRepository.libsonnet'),
+  backupStorageLocation: (import 'backupStorageLocation.libsonnet'),
+  deleteBackupRequest: (import 'deleteBackupRequest.libsonnet'),
+  downloadRequest: (import 'downloadRequest.libsonnet'),
+  podVolumeBackup: (import 'podVolumeBackup.libsonnet'),
+  podVolumeRestore: (import 'podVolumeRestore.libsonnet'),
+  restore: (import 'restore.libsonnet'),
+  schedule: (import 'schedule.libsonnet'),
+  serverStatusRequest: (import 'serverStatusRequest.libsonnet'),
+  volumeSnapshotLocation: (import 'volumeSnapshotLocation.libsonnet'),
+}

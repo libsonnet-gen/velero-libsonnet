@@ -1,0 +1,10 @@
+{
+  "description": "velero jsonnet library",
+  "groups": "velero.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/vmware-tanzu/velero",
+    "crdPath": "config/crd/v1/bases",
+    "versionLimit": 4
+  }
+}
